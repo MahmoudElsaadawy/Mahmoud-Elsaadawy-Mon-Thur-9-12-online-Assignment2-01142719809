@@ -2,7 +2,6 @@ const path = require("path")
 const fs = require("fs")
 const events = require("events")
 const os = require("os");
-const { log } = require("console");
 
 // 1
 function currentFilePath() {

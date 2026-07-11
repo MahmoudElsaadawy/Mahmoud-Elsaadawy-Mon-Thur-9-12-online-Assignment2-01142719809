@@ -2,7 +2,6 @@ const path = require("path");
 const fs = require("fs");
 const events = require("events");
 const os = require("os");
-const { EventEmitter } = require("stream");
 
 // 1
 function currentFilePath() {
@@ -92,7 +91,7 @@ function createFolderSync() {
 createFolderSync();
 
 // 12
-const emitter = new EventEmitter();
+const emitter = new events.EventEmitter();
 emitter.on("start", () => {
   console.log("Welcome event triggered!");
 });
